@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Profile placeholder">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#1e293b" />
+      <stop offset="1" stop-color="#0f172a" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)"/>
+  <circle cx="256" cy="180" r="100" fill="#0ea5a4" opacity="0.95" />
+  <rect x="116" y="320" width="280" height="120" rx="12" fill="#0b1220" opacity="0.6" />
+  <text x="256" y="200" font-family="Poppins, sans-serif" font-size="96" fill="#062023" text-anchor="middle" alignment-baseline="middle">MM</text>
+</svg>
